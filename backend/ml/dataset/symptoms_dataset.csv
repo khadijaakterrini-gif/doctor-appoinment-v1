@@ -1,0 +1,96 @@
+symptoms,specialty
+headache dizziness memory problem,Neurologist
+severe headache numbness in arm loss of balance,Neurologist
+headache dizziness fainting seizures,Neurologist
+migraine neck stiffness tremors tingling in hands,Neurologist
+memory loss dizziness chronic headache,Neurologist
+numbness paralysis tremors head pressure,Neurologist
+headache dizziness vision loss confusion,Neurologist
+brain fog memory problem severe migraine,Neurologist
+fainting spell numbness in face loss of coordination,Neurologist
+chest pain shortness of breath heart palpitations,Cardiologist
+chest pain high blood pressure irregular heartbeat,Cardiologist
+tight chest shortness of breath ankle swelling,Cardiologist
+chest pressure fatigue during exercise palpitations,Cardiologist
+shortness of breath chest pain high blood pressure,Cardiologist
+irregular heartbeat chest pain dizziness,Cardiologist
+high blood pressure dizziness chest discomfort,Cardiologist
+heart racing shortness of breath fatigue,Cardiologist
+skin rash itching redness acne,Dermatologist
+skin rash eczema hives skin peeling,Dermatologist
+itching redness hair loss skin lesion,Dermatologist
+acne psoriasis dry skin scalp itching,Dermatologist
+skin rash itching redness blisters,Dermatologist
+allergic rash itching red spots skin allergy,Dermatologist
+fungal infection skin scaling red patches,Dermatologist
+hives itching burning sensation skin,Dermatologist
+blurred vision eye pain double vision,Ophthalmologist
+red eyes eye strain vision loss dry eyes,Ophthalmologist
+eye pain sensitivity to light floaters,Ophthalmologist
+blurred vision red eyes eye discharge,Ophthalmologist
+itchy eyes watery eyes vision distortion,Ophthalmologist
+eye fatigue cloudy vision night blindness,Ophthalmologist
+double vision eye swelling eye discomfort,Ophthalmologist
+tooth pain gum swelling bleeding gums,Dentist
+tooth sensitivity cavity jaw pain bad breath,Dentist
+toothache loose tooth swollen gums,Dentist
+bleeding gums severe tooth pain cavity,Dentist
+mouth sore tooth sensitivity throbbing tooth pain,Dentist
+dental cavity wisdom tooth pain jaw soreness,Dentist
+gum bleeding tooth decay tooth pain,Dentist
+ear pain sore throat nasal congestion,ENT Specialist
+hearing loss sinus pressure ringing in ears,ENT Specialist
+tinnitus voice hoarseness runny nose,ENT Specialist
+ear infection sore throat sinus pain,ENT Specialist
+blocked nose earache throat irritation,ENT Specialist
+difficulty swallowing hoarse voice sinus headache,ENT Specialist
+ear discharge hearing reduction throat pain,ENT Specialist
+joint pain knee pain back pain shoulder stiffness,Orthopedic Specialist
+bone fracture joint swelling arthritis,Orthopedic Specialist
+lower back stiffness bone pain ligament strain,Orthopedic Specialist
+knee swelling joint pain mobility issue,Orthopedic Specialist
+muscle cramp joint pain shoulder pain,Orthopedic Specialist
+spine pain joint inflammation wrist pain,Orthopedic Specialist
+fracture bone ache stiff joints,Orthopedic Specialist
+menstrual cramps irregular period pelvic pain,Gynecologist
+pregnancy checkup vaginal discharge heavy bleeding,Gynecologist
+pelvic pain irregular menstrual cycle ovarian pain,Gynecologist
+period pain excessive bleeding vaginal itching,Gynecologist
+pregnancy symptoms morning sickness pelvic discomfort,Gynecologist
+delayed period menstrual discomfort vaginal discharge,Gynecologist
+infant fever child cough growth concern,Pediatrician
+toddler rash childhood immunization child stomach ache,Pediatrician
+infant vomiting child fever ear irritation,Pediatrician
+child cold fever runny nose toddler cough,Pediatrician
+child appetite loss fever vaccination,Pediatrician
+infant diarrhea toddler fever child allergy,Pediatrician
+severe anxiety depression insomnia mood swings,Psychiatrist
+panic attacks hallucination chronic stress sadness,Psychiatrist
+depression anxiety sleep trouble mood instability,Psychiatrist
+bipolar mood swings suicidal thoughts anxiety,Psychiatrist
+mental stress insomnia panic attack fear,Psychiatrist
+emotional numbness social anxiety depressive episode,Psychiatrist
+stomach pain acid reflux heartburn bloating,Gastroenterologist
+constipation diarrhea nausea vomiting indigestion,Gastroenterologist
+abdominal cramps gas stomach ulcer loss of appetite,Gastroenterologist
+acid reflux heartburn chest burning sensation,Gastroenterologist
+stomach cramps frequent diarrhea indigestion,Gastroenterologist
+nausea vomiting gastric irritation stomach ache,Gastroenterologist
+bloating gas stomach discomfort constipation,Gastroenterologist
+kidney stone painful urination frequent urination,Urologist
+blood in urine prostate issues difficulty urinating,Urologist
+burning urination kidney pain frequent urge to urinate,Urologist
+urinary tract infection painful urination urine retention,Urologist
+bladder pain kidney stone flank pain,Urologist
+prostate enlargement weak urine stream burning urination,Urologist
+general fever body aches mild cold,General Physician
+general weakness loss of appetite seasonal allergy,General Physician
+mild fever fatigue cold runny nose,General Physician
+body pain mild headache low energy,General Physician
+chills body shivering mild fever tiredness,General Physician
+seasonal cold sneezing mild sore throat,General Physician
+persistent fever unexplained weight loss chronic fatigue,Medicine Specialist
+general infection viral illness body pain,Medicine Specialist
+high fever weakness body aches,Medicine Specialist
+unexplained fever fatigue weight loss night sweats,Medicine Specialist
+chronic weakness viral fever systemic infection,Medicine Specialist

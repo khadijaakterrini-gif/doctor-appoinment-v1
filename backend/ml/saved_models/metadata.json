@@ -1,0 +1,46 @@
+{
+  "best_model": "LogisticRegression",
+  "metrics": {
+    "accuracy": 0.7917,
+    "precision": 0.8611,
+    "recall": 0.7917,
+    "f1_score": 0.7917
+  },
+  "all_metrics": {
+    "RandomForest": {
+      "accuracy": 0.7083,
+      "precision": 0.8542,
+      "recall": 0.7083,
+      "f1_score": 0.7278
+    },
+    "LogisticRegression": {
+      "accuracy": 0.7917,
+      "precision": 0.8611,
+      "recall": 0.7917,
+      "f1_score": 0.7917
+    },
+    "DecisionTree": {
+      "accuracy": 0.75,
+      "precision": 0.8958,
+      "recall": 0.75,
+      "f1_score": 0.7694
+    }
+  },
+  "classes": [
+    "Cardiologist",
+    "Dentist",
+    "Dermatologist",
+    "ENT Specialist",
+    "Gastroenterologist",
+    "General Physician",
+    "Gynecologist",
+    "Medicine Specialist",
+    "Neurologist",
+    "Ophthalmologist",
+    "Orthopedic Specialist",
+    "Pediatrician",
+    "Psychiatrist",
+    "Urologist"
+  ],
+  "feature_count": 666
+}

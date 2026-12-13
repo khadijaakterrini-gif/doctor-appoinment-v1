@@ -1,0 +1,149 @@
+2026-08-07T19:28:44.596Z [error]: Update appointment status error: 
+Invalid `prisma.appointment.findUnique()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/doctorController.js:132:50
+
+  129 }
+  130 
+  131 try {
+→ 132   const appointment = await prisma.appointment.findUnique({
+          where: {
+        +   id: Int
+          }
+        })
+
+Argument `id` is missing.
+2026-08-07T19:28:44.600Z [error]: Cancel appointment error: 
+Invalid `prisma.appointment.findUnique()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:169:50
+
+  166 const { id } = req.params;
+  167 
+  168 try {
+→ 169   const appointment = await prisma.appointment.findUnique({
+          where: {
+        +   id: Int
+          },
+          include: {
+            doctor: {
+              select: {
+                name: true
+              }
+            }
+          }
+        })
+
+Argument `id` is missing.
+2026-08-07T19:29:15.705Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 5,
+          comment: "Great"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 5,
+          comment: "Great"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.
+2026-08-07T19:30:12.700Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 5,
+          comment: "Great"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 5,
+          comment: "Great"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.
+2026-08-07T19:30:13.080Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 4,
+          comment: "Updated"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 4,
+          comment: "Updated"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.

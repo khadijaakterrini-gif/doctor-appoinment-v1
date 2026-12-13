@@ -1,0 +1,259 @@
+2026-07-15T03:46:30.299Z [info]: Server is running on port 3000
+2026-07-15T03:46:30.301Z [info]: Connected to the SQLite database.
+2026-07-15T03:49:35.213Z [info]: POST /auth/login
+2026-07-15T03:51:02.058Z [info]: POST /auth/register
+2026-07-15T03:51:05.562Z [info]: OTP sent successfully to khadija.akter.rini@gmail.com
+2026-07-15T03:51:29.535Z [info]: POST /auth/verify-otp
+2026-07-15T03:59:06.235Z [info]: POST /auth/login
+2026-07-15T05:30:05.853Z [info]: Server is running on port 3000
+2026-07-15T05:30:05.855Z [info]: Connected to the SQLite database.
+2026-07-15T05:31:59.278Z [info]: POST /auth/register
+2026-07-15T05:32:02.584Z [info]: OTP sent successfully to user@gmail.com
+2026-07-15T05:34:45.969Z [info]: Server is running on port 3000
+2026-07-15T05:34:45.972Z [info]: Connected to the SQLite database.
+2026-07-15T05:34:46.018Z [info]: Server is running on port 3000
+2026-07-15T05:34:46.022Z [info]: Connected to the SQLite database.
+2026-07-15T05:35:06.265Z [info]: Server is running on port 3000
+2026-07-15T05:35:06.269Z [info]: Connected to the SQLite database.
+2026-07-15T05:35:06.329Z [info]: Server is running on port 3000
+2026-07-15T05:35:06.336Z [info]: Connected to the SQLite database.
+2026-07-15T05:40:33.440Z [info]: Server is running on port 3000
+2026-07-15T05:40:33.442Z [info]: Connected to the SQLite database.
+2026-07-15T05:41:59.099Z [info]: POST /auth/login
+2026-07-15T05:42:08.682Z [info]: POST /auth/login
+2026-07-15T05:42:17.166Z [info]: POST /auth/login
+2026-07-15T05:43:41.914Z [info]: POST /auth/register
+2026-07-15T05:43:44.932Z [info]: OTP sent successfully to khadija.akter.rini@gmail.com
+2026-07-15T05:44:31.486Z [info]: POST /auth/verify-otp
+2026-07-15T05:51:20.370Z [info]: POST /auth/login
+2026-07-15T08:31:39.560Z [info]: POST /auth/register
+2026-07-15T08:31:42.736Z [info]: OTP sent successfully to 2slow71@gmail.com
+2026-07-16T03:41:29.033Z [info]: Server is running on port 3000
+2026-07-16T03:41:29.035Z [info]: Connected to the SQLite database.
+2026-07-16T03:41:29.058Z [info]: Server is running on port 3000
+2026-07-16T03:41:29.060Z [info]: Connected to the SQLite database.
+2026-07-16T03:43:01.874Z [info]: Server is running on port 3000
+2026-07-16T03:43:01.876Z [info]: Connected to the SQLite database.
+2026-07-16T03:43:02.091Z [info]: Server is running on port 3000
+2026-07-16T03:43:02.093Z [info]: Connected to the SQLite database.
+2026-07-20T18:05:51.791Z [info]: Server is running on port 3000
+2026-07-20T18:05:51.791Z [info]: Server is running on port 3000
+2026-07-20T18:05:51.791Z [info]: Server is running on port 3000
+2026-07-20T18:08:02.956Z [info]: Server is running on port 3000
+2026-07-20T18:08:26.716Z [info]: Server is running on port 3000
+2026-07-20T18:08:45.625Z [info]: Server is running on port 3000
+2026-07-20T18:08:45.641Z [info]: Server is running on port 3000
+2026-07-20T18:08:45.642Z [info]: Server is running on port 3000
+2026-07-20T18:11:33.566Z [info]: Server is running on port 3000
+2026-07-20T18:11:33.630Z [info]: Server is running on port 3000
+2026-07-20T18:11:33.763Z [info]: Server is running on port 3000
+2026-07-20T18:15:39.673Z [info]: GET /auth/register
+2026-07-20T18:16:55.795Z [info]: Server is running on port 3000
+2026-07-20T18:16:55.795Z [info]: Server is running on port 3000
+2026-07-20T18:16:55.795Z [info]: Server is running on port 3000
+2026-07-20T18:17:04.316Z [info]: Server is running on port 3000
+2026-08-07T19:28:21.466Z [info]: Server is running on port 3000
+2026-08-07T19:28:29.741Z [info]: GET /api/doctors/search
+2026-08-07T19:28:29.744Z [info]: GET /api/doctors/search?q=cardio
+2026-08-07T19:28:32.832Z [info]: GET /api/admin/dashboard
+2026-08-07T19:28:35.646Z [info]: GET /api/doctor/stats
+2026-08-07T19:28:35.649Z [info]: GET /api/notifications
+2026-08-07T19:28:43.403Z [info]: POST /api/patient/appointments
+2026-08-07T19:28:43.702Z [info]: GET /api/patient/appointments
+2026-08-07T19:28:44.589Z [info]: PUT /api/doctor/appointments/undefined/status
+2026-08-07T19:28:44.596Z [error]: Update appointment status error: 
+Invalid `prisma.appointment.findUnique()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/doctorController.js:132:50
+
+  129 }
+  130 
+  131 try {
+→ 132   const appointment = await prisma.appointment.findUnique({
+          where: {
+        +   id: Int
+          }
+        })
+
+Argument `id` is missing.
+2026-08-07T19:28:44.598Z [info]: PUT /api/patient/appointments/undefined/cancel
+2026-08-07T19:28:44.600Z [error]: Cancel appointment error: 
+Invalid `prisma.appointment.findUnique()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:169:50
+
+  166 const { id } = req.params;
+  167 
+  168 try {
+→ 169   const appointment = await prisma.appointment.findUnique({
+          where: {
+        +   id: Int
+          },
+          include: {
+            doctor: {
+              select: {
+                name: true
+              }
+            }
+          }
+        })
+
+Argument `id` is missing.
+2026-08-07T19:28:44.602Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:29:08.557Z [info]: POST /api/patient/appointments
+2026-08-07T19:29:11.990Z [info]: GET /api/patient/appointments
+2026-08-07T19:29:12.925Z [info]: PUT /api/doctor/appointments/1/status
+2026-08-07T19:29:14.060Z [info]: PUT /api/patient/appointments/1/cancel
+2026-08-07T19:29:15.398Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:29:15.705Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 5,
+          comment: "Great"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 5,
+          comment: "Great"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.
+2026-08-07T19:29:15.706Z [info]: PUT /api/doctor/time-slots
+2026-08-07T19:29:17.040Z [info]: GET /api/doctors/search?q=neurosci
+2026-08-07T19:30:06.937Z [info]: Server is running on port 3000
+2026-08-07T19:30:09.819Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:30:12.700Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 5,
+          comment: "Great"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 5,
+          comment: "Great"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.
+2026-08-07T19:30:12.704Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:30:13.080Z [error]: Rate doctor error: 
+Invalid `prisma.review.upsert()` invocation in
+/Users/naimurrahaman/Documents/development/doctor-appointment/backend/controllers/patientController.js:219:40
+
+  216   return res.status(404).json({ error: 'Doctor not found' });
+  217 }
+  218 
+→ 219 const review = await prisma.review.upsert({
+        where: {
+          patientId_doctorId: {
+          ~~~~~~~~~~~~~~~~~~
+            patientId: 1,
+            doctorId: 3
+          },
+      ?   id?: Int,
+      ?   AND?: ReviewWhereInput | ReviewWhereInput[],
+      ?   OR?: ReviewWhereInput[],
+      ?   NOT?: ReviewWhereInput | ReviewWhereInput[],
+      ?   patientId?: IntFilter | Int,
+      ?   doctorId?: IntFilter | Int,
+      ?   rating?: IntFilter | Int,
+      ?   comment?: StringNullableFilter | String | Null,
+      ?   patient?: PatientScalarRelationFilter | PatientWhereInput,
+      ?   doctor?: DoctorScalarRelationFilter | DoctorWhereInput
+        },
+        update: {
+          rating: 4,
+          comment: "Updated"
+        },
+        create: {
+          patientId: 1,
+          doctorId: 3,
+          rating: 4,
+          comment: "Updated"
+        }
+      })
+
+Unknown argument `patientId_doctorId`. Available options are marked with ?.
+2026-08-07T19:30:13.082Z [info]: GET /api/doctors/3
+2026-08-07T19:36:35.925Z [info]: Server is running on port 3000
+2026-08-07T19:36:38.812Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:36:44.475Z [info]: POST /api/patient/rate-doctor
+2026-08-07T19:36:47.395Z [info]: GET /api/doctors/3
+2026-08-07T19:36:50.571Z [info]: GET /api/notifications
+2026-08-07T19:44:45.764Z [info]: Server is running on port 3000
+2026-08-07T19:44:48.640Z [info]: GET /api/doctors/search
+2026-08-07T19:44:48.643Z [info]: GET /api/doctors/search?q=doc
+2026-08-07T19:44:52.474Z [info]: GET /api/doctors/3
+2026-08-07T19:44:55.898Z [info]: GET /api/patient/profile
+2026-08-07T19:44:56.604Z [info]: GET /api/patient/appointments
+2026-08-07T19:44:57.766Z [info]: GET /api/doctor/profile
+2026-08-07T19:44:58.396Z [info]: GET /api/doctor/stats
+2026-08-07T19:45:00.333Z [info]: GET /api/notifications
+2026-08-07T19:45:00.602Z [info]: GET /api/admin/dashboard
+2026-08-07T19:45:00.915Z [info]: GET /api/admin/doctors
+2026-08-07T19:45:01.483Z [info]: GET /api/admin/patients
+2026-08-07T19:45:02.047Z [info]: GET /api/admin/appointments
+2026-08-07T19:45:02.804Z [info]: GET /api/admin/dashboard
+2026-08-07T19:46:37.582Z [info]: Server is running on port 3000
+2026-08-07T19:46:40.466Z [info]: POST /api/auth/login
+2026-08-07T19:46:54.465Z [info]: Server is running on port 3000
+2026-08-07T19:46:57.408Z [info]: POST /auth/login
+2026-08-07T19:47:00.443Z [info]: GET /api/admin/dashboard
+2026-08-07T19:47:00.444Z [info]: GET /api/admin/doctors
+2026-08-07T19:47:05.510Z [info]: Server is running on port 3000
+2026-08-07T19:47:08.447Z [info]: POST /auth/login
+2026-08-07T19:47:16.815Z [info]: Server is running on port 3000
+2026-08-07T19:47:19.747Z [info]: POST /auth/login
+2026-08-07T19:47:21.793Z [info]: GET /api/admin/dashboard
+2026-08-07T19:47:24.303Z [info]: GET /api/admin/doctors
+2026-08-07T19:47:24.846Z [info]: GET /api/admin/patients
+2026-08-07T19:47:25.481Z [info]: GET /api/admin/appointments
+2026-08-26T14:51:25.708Z [info]: Server is running on port 3000
